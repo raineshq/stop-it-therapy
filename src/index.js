@@ -76,6 +76,14 @@ function getHTML(showResult, donationUrl) {
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://freetherapynow.com/">
   <meta property="og:title" content="Free Therapy Now">
+  <meta property="og:image" content="https://freetherapynow.com/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustrated wooden booth with a yellow Free Therapy Now sign">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://freetherapynow.com/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Illustrated wooden booth with a yellow Free Therapy Now sign">
   <meta property="og:description" content="Enter a problem anonymously and get a brief response. Free Therapy Now does not provide therapy or mental health services.">
   <script type="application/ld+json">
     {

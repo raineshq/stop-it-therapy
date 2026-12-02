@@ -10,6 +10,6 @@ for (const path of ['/', '/session/']) {
   await writeFile(`${directory}index.html`, await response.text());
 }
 
-for (const file of ['robots.txt', 'sitemap.xml', 'llms.txt']) {
+for (const file of ['robots.txt', 'sitemap.xml', 'llms.txt', 'social-preview.jpg']) {
   await copyFile(new URL(`../public/${file}`, import.meta.url), `dist/${file}`);
 }
