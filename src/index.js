@@ -62,18 +62,7 @@ function getHTML(showResult, donationUrl) {
       <p class="result-note">We have found this action solves 99.9% of the problems we hear our members have.</p>
       <p class="donation">If this session has been helpful, please give $5.</p>
       ${giveButton}
-    </div>
-    <section class="follow-up" aria-labelledby="follow-up-heading">
-      <h3 id="follow-up-heading">If you are unsatisfied with your therapy session today, we suggest watching the following video that may provide further support.</h3>
-      <iframe
-        title="Further support video"
-        src="https://www.youtube-nocookie.com/embed/Ywc4q6qUvDk"
-        loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="encrypted-media; picture-in-picture"
-        allowfullscreen></iframe>
-      <a href="https://www.youtube.com/watch?v=Ywc4q6qUvDk">Watch on YouTube</a>
-    </section>`;
+    </div>`;
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -235,26 +224,6 @@ function getHTML(showResult, donationUrl) {
       font-size: 0.875rem;
       line-height: 1.4;
     }
-    .follow-up {
-      margin-top: 2rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid #947b66;
-    }
-    .follow-up h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      line-height: 1.5;
-    }
-    .follow-up iframe {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      margin: 1rem 0 0.55rem;
-      border: 0;
-      border-radius: 6px;
-      background: #202a23;
-    }
-    .follow-up a { color: #514339; font-size: 0.875rem; }
     .stop-it {
       font-size: clamp(5rem, 20vw, 6.4rem);
       font-weight: 900;
